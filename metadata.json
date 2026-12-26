@@ -1,0 +1,6 @@
+{
+  "name": "NebulaXPro2",
+  "description": "Android mouse and keyboard mapping studio and downloadable Kotlin/Gradle project inspired by Nebula Mouse Pro, featuring interactive HUD mapping, per-game profiles, sensitivity calibration, and low-latency configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
